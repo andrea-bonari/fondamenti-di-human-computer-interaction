@@ -4,5 +4,6 @@
   "baseFontSize": 16,
   "enabledCssSnippets": [
     "image-center"
-  ]
+  ],
+  "showRibbon": true
 }
